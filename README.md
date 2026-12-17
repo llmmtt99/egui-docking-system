@@ -77,7 +77,7 @@ cargo test --no-fail-fast
 
 ## Built with
 
-This project was generated with Multica + Gemini Neon + DeepSeek V4.1 Flash.
+This project was generated with Gemini Neon + DeepSeek V4.1 Flash.
 
 ## License
 

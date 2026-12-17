@@ -77,7 +77,7 @@ cargo test --no-fail-fast
 
 ## 生成方式
 
-本项目由 Multica + Gemini Neon + DeepSeek V4.1 Flash 生成。
+本项目由 Gemini Neon + DeepSeek V4.1 Flash 生成。
 
 ## 许可证
 
