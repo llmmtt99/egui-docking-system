@@ -55,8 +55,6 @@ cd tests
 cargo test --no-fail-fast
 ```
 
-See [`docs/qa-gate.md`](docs/qa-gate.md) for the full QA gate commands and review checklist, and [`docs/docking-design-notes.md`](docs/docking-design-notes.md) for design notes comparing this implementation with `Qt-Advanced-Docking-System` and `egui_dock`.
-
 ## Repository structure
 
 ```text
@@ -67,7 +65,6 @@ See [`docs/qa-gate.md`](docs/qa-gate.md) for the full QA gate commands and revie
 │   ├── docking-interaction/   # drag state machine, hit testing, compass, commands
 │   └── docking-egui/          # egui adapter, rendering, overlays, window hosts, demo
 ├── tests/                     # independent QA workspace (cross-crate tests)
-├── docs/                      # QA gate and design notes
 └── .github/workflows/ci.yml   # CI on windows-latest
 ```
 

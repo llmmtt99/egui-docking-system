@@ -10,3 +10,6 @@ target/
 Thumbs.db
 .idea/
 .vscode/
+
+# Local-only docs (not tracked)
+/docs/

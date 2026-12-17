@@ -55,8 +55,6 @@ cd tests
 cargo test --no-fail-fast
 ```
 
-完整的门禁命令与评审清单见 [`docs/qa-gate.md`](docs/qa-gate.md)，与 `Qt-Advanced-Docking-System`、`egui_dock` 的对照设计笔记见 [`docs/docking-design-notes.md`](docs/docking-design-notes.md)。
-
 ## 仓库结构
 
 ```text
@@ -67,7 +65,6 @@ cargo test --no-fail-fast
 │   ├── docking-interaction/   # 拖拽状态机、命中测试、罗盘、命令
 │   └── docking-egui/          # egui 适配、渲染、覆盖层、浮窗后端、demo
 ├── tests/                     # 独立 QA 工作区（跨 crate 测试）
-├── docs/                      # QA 门禁与设计笔记
 └── .github/workflows/ci.yml   # windows-latest CI
 ```
 
