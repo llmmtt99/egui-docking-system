@@ -78,6 +78,10 @@ See [`docs/qa-gate.md`](docs/qa-gate.md) for the full QA gate commands and revie
 - The project has been tested on a multi-monitor Windows environment; CI runs on `windows-latest`.
 - egui is currently pinned to `0.38` in this workspace.
 
+## Built with
+
+This project was generated with Multica + Gemini Neon + DeepSeek V4.1 Flash.
+
 ## License
 
 Licensed under either of

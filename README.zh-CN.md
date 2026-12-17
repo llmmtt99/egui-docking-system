@@ -78,6 +78,10 @@ cargo test --no-fail-fast
 - 目前已在 Windows 多屏环境实测；CI 运行在 `windows-latest`。
 - 本工作区当前固定使用 `egui` `0.38`。
 
+## 生成方式
+
+本项目由 Multica + Gemini Neon + DeepSeek V4.1 Flash 生成。
+
 ## 许可证
 
 采用以下任一许可证授权：
