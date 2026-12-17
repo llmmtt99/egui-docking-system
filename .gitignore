@@ -1,0 +1,12 @@
+# Rust build output
+target/
+
+# Local reference clones (not part of this project)
+/egui_dock/
+/Qt-Advanced-Docking-System/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

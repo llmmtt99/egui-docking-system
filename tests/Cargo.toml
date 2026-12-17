@@ -1,0 +1,46 @@
+# 独立 QA 测试包（Stage 4）：只消费三个实现 crate 的公开 API，
+# 不修改 workspace 根的 Cargo.toml，因此自成一个独立 workspace。
+[workspace]
+
+[package]
+name = "phase3-qa"
+version = "0.0.0"
+edition = "2021"
+publish = false
+autotests = false
+
+[dependencies]
+docking-core = { path = "../crates/docking-core", features = ["serde"] }
+docking-interaction = { path = "../crates/docking-interaction" }
+docking-egui = { path = "../crates/docking-egui" }
+egui = "0.38"
+eframe = { version = "0.38", default-features = false, features = ["glow", "default_fonts"] }
+serde_json = "1.0"
+
+[[test]]
+name = "phase3_compass"
+path = "phase3_compass.rs"
+
+[[test]]
+name = "phase3_leaf_and_floating"
+path = "phase3_leaf_and_floating.rs"
+
+[[test]]
+name = "phase3_cross_surface"
+path = "phase3_cross_surface.rs"
+
+[[test]]
+name = "phase3_policy_and_snapshot"
+path = "phase3_policy_and_snapshot.rs"
+
+[[test]]
+name = "phase3_window_host_and_demo"
+path = "phase3_window_host_and_demo.rs"
+
+[[test]]
+name = "docking25_stage2"
+path = "docking25_stage2.rs"
+
+[[test]]
+name = "i18n_regression"
+path = "i18n_regression.rs"

@@ -1,0 +1,11 @@
+[package]
+name = "docking-interaction"
+version = "0.1.0"
+edition = "2021"
+description = "Pointer-to-command interaction layer for a Rust docking system: drag state machine, hit testing and separator math."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/llmmtt99/egui-docking-system"
+publish = false
+
+[dependencies]
+docking-core = { path = "../docking-core" }

@@ -1,0 +1,18 @@
+[package]
+name = "docking-egui"
+version = "0.1.0"
+edition = "2021"
+description = "egui render adapter for a Rust docking system: read-only layout rendering, drag overlay and pointer-to-command adapter."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/llmmtt99/egui-docking-system"
+publish = false
+
+[dependencies]
+docking-core = { path = "../docking-core" }
+docking-interaction = { path = "../docking-interaction" }
+egui = { version = "0.38" }
+
+[dev-dependencies]
+docking-core = { path = "../docking-core", features = ["serde"] }
+eframe = { version = "0.38", default-features = false, features = ["glow", "default_fonts"] }
+serde_json = "1.0"
